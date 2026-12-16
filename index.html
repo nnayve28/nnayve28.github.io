@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Noah Nayve</title>
-  <meta name="description" content="Noah Nayve is a Statistics student at Cal Poly San Luis Obispo who builds predictive models, data pipelines, and dashboards.">
+  <meta name="description" content="Noah Nayve is a Statistics student at Cal Poly San Luis Obispo">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -26,7 +26,7 @@
         <a href="#skills">Skills</a>
         <a href="#courses">Courses</a>
         <a href="https://github.com/nnayve28">GitHub</a>
-        <a href="www.linkedin.com/in/nnayve28">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/nnayve28">LinkedIn</a>
         <a href="assets/Noah_Nayve_Resume.pdf">Resume</a>
       </nav>
     </div>
@@ -39,7 +39,7 @@
         <p class="subtitle">Statistics major, Computer Science minor, Cal Poly San Luis Obispo</p>
         <h1>Noah Nayve</h1>
         <p class="lead">I am a Statistics student with a computer science minor. Currently, I am a research and development analyst for Cal Poly Baseball, program analyst for College Corps at the University of San Diego, and a research scholar for BEACoN at Cal Poly.</p>
-        <p>Email: <a href="mailto:you@example.edu">nnayve@calpoly.edu</a></p>
+        <p>Email: <a href="mailto:nnayve@calpoly.edu">nnayve@calpoly.edu</a></p>
       </div>
       <img src="assets/Noah_Nayve_Headshot.jpg" alt="Noah Nayve" width="180" height="180">
     </section>
@@ -67,147 +67,113 @@
       <h3>Other projects</h3>
       <div class="grid">
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/table-wrangling.png" alt="Bar chart of average 2022 population density by continent, with Asia highest and South America lowest">
           <h3>Wrangling real-world tables</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Combined a world population dataset with a global corruption index to answer 12 questions, such as which countries' corruption scores fell 10 or more points from 2012 to 2021 and how population density differs by continent. Solved each question with pandas filtering, joins and group-bys.</p>
           <ul class="tags"><li>pandas</li><li>joins</li><li>group by</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS02 to DS04 notebook (HTML). Full analysis: your Lab 1 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="labs/table-wrangling.html">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/data-visualization.png" alt="Horizontal bar chart of the number of Shark Tank pitches per industry, led by Food and Beverage">
           <h3>Visualizing data</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Cleaned six seasons of Shark Tank pitch data and calculated company valuations, each shark's total investment, and funding rates by industry. Built pandas and Altair charts comparing funded and unfunded pitches by industry and by the gender makeup of founding teams.</p>
           <ul class="tags"><li>Altair</li><li>visual design</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS06 notebook (HTML). Full analysis: your Lab 2 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="labs/data-visualization.html">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/distance-similarity.png" alt="Scatterplot of horsepower vs. miles per gallon, colored and shaped by vehicle origin">
           <h3>Distance and similarity</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Explored what drives fuel efficiency in 1970s and 1980s cars using Altair scatterplots, correlations and trend lines by origin and cylinder count. Then recommended newer cars similar to a 1973 Volkswagen Super Beetle using Euclidean distance, and showed how skipping standardization lets weight dominate the results.</p>
           <ul class="tags"><li>distance metrics</li><li>scaling</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS07 and DS08 notebook (HTML). Full analysis: your Lab 3 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="labs/distance-similarity.html">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
-          <h3>Text as data</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>bag of words</li><li>TF-IDF</li></ul>
-          <div class="spacer"></div>
-          <div class="links">
-            <!-- Notebook: your exported DS09 notebook (HTML). Full analysis: your Lab 3 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
-          </div>
-        </article>
-        <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/linear-regression.png" alt="Scatterplot of penguin body mass vs. bill depth with a trend line for each species and a black overall line sloping the opposite way">
           <h3>Exploring linear regressions</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Predicted Palmer penguin body mass from flipper length, bill measurements, species and sex with linear regression pipelines. Showed how adding species flips the direction of the bill-depth relationship, and compared linear regression with KNN, including why KNN cannot predict beyond the range of its training data.</p>
           <ul class="tags"><li>regression</li><li>one-hot encoding</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS11 and DS12 notebook (HTML). Full analysis: your Lab 4 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="labs/linear-regression.html">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/evaluating-models.png" alt="Bar chart comparing training and cross-validated RMSE for KNN and linear regression">
           <h3>Evaluating models</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Joined three Digital Democracy tables on California lawmakers to predict each lawmaker's ideology from their alignment with 41 organizations. Compared training and cross-validated RMSE for linear regression and KNN, and found that the model using all 41 organizations fit the training data best but predicted new lawmakers worse than simpler models.</p>
           <ul class="tags"><li>train/test split</li><li>cross-validation</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS13 notebook (HTML). Full analysis: your Lab 5 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="labs/evaluating-models.html">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/grid-search.png" alt="Line chart of cross-validated RMSE against K, with the lowest-error K circled">
           <h3>Tuning models with grid search</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Tuned KNN on the same lawmaker data, first by looping over K and then with GridSearchCV across K, distance metric and weighting (best: K = 20, Manhattan distance, distance weighting). Also tested all 820 pairs of organizations and found that the best pair beat the 41-organization models.</p>
           <ul class="tags"><li>pipelines</li><li>grid search</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS14 and DS15 notebook (HTML). Full analysis: your Lab 5 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="labs/evaluating-models.html">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/nearest-neighbors.png" alt="Scatterplot of ST depression vs. maximum heart rate for training patients, colored by heart disease diagnosis">
           <h3>Classifying with nearest neighbors</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Built a heart disease screening classifier on Cleveland Clinic patient data with KNN and compared it with a majority-class baseline. Used a confusion matrix, precision, recall and F1 to explain why missed disease (false negatives) matters most for a screening test.</p>
           <ul class="tags"><li>KNN</li><li>precision and recall</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS16 notebook (HTML). Full analysis: your Lab 6 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="labs/nearest-neighbors.html">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/logistic-svm.png" alt="S-shaped logistic regression curve of heart disease probability against maximum heart rate, with patients plotted at 0 and 1">
           <h3>Logistic regression and SVMs</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Modeled heart disease with logistic regression, reading coefficients as odds multipliers, and drew a linear SVM's decision boundary on two features. Tuned KNN, logistic regression and SVM by cross-validated F1, chose logistic regression (CV F1 0.824), and graded it once on the test set.</p>
           <ul class="tags"><li>logistic regression</li><li>SVM</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS17 notebook (HTML). Full analysis: your Lab 6 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="labs/nearest-neighbors.html">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/decision-trees.png" alt="Line chart of training vs. cross-validated accuracy as decision tree depth increases">
           <h3>Decision trees and random forests</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Predicted Titanic passenger survival with decision trees, checked the root split's Gini impurity by hand, and tuned tree depth with cross-validation and GridSearchCV. Compared the tuned tree with a 200-tree random forest, which improved accuracy only slightly.</p>
           <ul class="tags"><li>decision trees</li><li>random forests</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS18 and the ensembles notebook notebook (HTML). Full analysis: your Lab 7 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="labs/decision-trees-random-forest.html">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/kmeans.png" alt="Two line charts of k-means inertia and silhouette score for K from 2 to 10">
           <h3>Clustering with k-means</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Clustered about 2,400 Spotify songs on nine audio features with k-means and evaluated the clusters with inertia, silhouette scores and the adjusted Rand index. Wrote a full report finding that the clusters group songs by sound and recording style rather than by genre (ARI 0.056).</p>
           <ul class="tags"><li>k-means</li><li>silhouette</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS19 and DS20 notebook (HTML). Full analysis: your Lab 8 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
-          </div>
-        </article>
-        <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
-          <h3>Hierarchical clustering and DBSCAN</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>hierarchical</li><li>DBSCAN</li></ul>
-          <div class="spacer"></div>
-          <div class="links">
-            <!-- Notebook: your exported DS21 and DS22 notebook (HTML). Full analysis: your Lab 8 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="labs/Kmeans-clustering.html">Full analysis</a>
           </div>
         </article>
       </div>
@@ -216,6 +182,18 @@
     <!-- =============================== EXPERIENCE =============================== -->
     <section id="experience" aria-labelledby="experience-heading">
       <h2 id="experience-heading">Work experience</h2>
+
+      <div class="entry">
+        <div class="when">Oct 2026 to Present</div>
+        <div>
+          <h3>Engineering Curriculum Analyst</h3>
+          <div class="where">Cal Poly BEACoN Research, San Luis Obispo</div>
+          <ul>
+            <li>Standardizing catalog data for engineering courses by building a Python (pandas) quarter-to-semester mapping pipeline</li>
+            <li>Identifying bottleneck courses by modeling an engineering curriculum as a directed graph with centrality measures</li>
+          </ul>
+        </div>
+      </div>
 
       <div class="entry">
         <div class="when">Sep 2024 to Present</div>
@@ -268,7 +246,7 @@
         </div>
         <div>
           <h3>Other</h3>
-          <ul class="tags"><li>R and R Shiny</li><li>SQL and Tableau</li></ul>
+          <ul class="tags"><li>R Shiny</li><li>SQL and Tableau</li></ul>
         </div>
       </div>
     </section>
